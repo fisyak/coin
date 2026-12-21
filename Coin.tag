@@ -34966,6 +34966,20 @@
       <anchor>a1c23e0c0dc558e47ced5e0726698a920</anchor>
       <arglist>(SoState *state)</arglist>
     </member>
+    <member kind="function" static="yes">
+      <type>static SbBool</type>
+      <name>getNestedCachingEnabled</name>
+      <anchorfile>classSoGLRenderCache.html</anchorfile>
+      <anchor>ac1ce5720ba72a0f7f75778460036548f</anchor>
+      <arglist>(void)</arglist>
+    </member>
+    <member kind="function" static="yes">
+      <type>static SbBool</type>
+      <name>setNestedCachingEnabled</name>
+      <anchorfile>classSoGLRenderCache.html</anchorfile>
+      <anchor>ad2ce97683b9b690ce766584105d3c81e</anchor>
+      <arglist>(SbBool enabled)</arglist>
+    </member>
     <member kind="function" protection="protected">
       <type>void</type>
       <name>destroy</name>
@@ -38048,6 +38062,13 @@
       <name>getNumBytesRead</name>
       <anchorfile>classSoInput.html</anchorfile>
       <anchor>a1b387b407e09ecadfb86828f27f2aabf</anchor>
+      <arglist>(void) const</arglist>
+    </member>
+    <member kind="function">
+      <type>SbBool</type>
+      <name>hasReadError</name>
+      <anchorfile>classSoInput.html</anchorfile>
+      <anchor>a550a28a30fcd66f34deb5e301c7aec3e</anchor>
       <arglist>(void) const</arglist>
     </member>
     <member kind="function" virtualness="virtual">
